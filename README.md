@@ -124,7 +124,7 @@ polaris-crew-planner/
 | Exact boundary | `test_rules.py::test_connection_boundary` (15 legal / 14 not), `test_duty_span_boundary_with_waits` (90 / 91), `test_span_limit_applies_to_single_leg` |
 | Longest duty first loses coverage | `test_selector.py::test_longest_duty_first_loses_coverage`. A greedy pick of the 3-leg duty covers 3 legs; the planner finds two 2-leg duties covering 4 |
 | Plan becomes invalid after an update | `test_planner.py::test_plan_becomes_invalid_after_update`. The base plan passes validation, then the same plan fails after `delay-L3` (P1 spans 95 min) and the planner drops P1 |
-| Changed-time example from DECISIONS.md | `test_examples.py::test_example_matches_expected[<file name>]`. Every `examples/*.json` with an `"expected"` block runs as a golden test |
+| Changed-time example from DECISIONS.md | `examples/my_example.json`, run by `test_examples.py::test_example_matches_expected[my_example.json]`. Every `examples/*.json` with an `"expected"` block runs as a golden test |
 
 Other tests:
 - **Every tie-break rule** in `test_selector.py`.
